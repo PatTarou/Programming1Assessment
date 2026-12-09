@@ -9,9 +9,9 @@ public class duration implements Comparable<duration> {
     int seconds;
 
     public duration(int hour, int minute, int second) {
-        hours = hour;
-        minutes = minute;
-        seconds = second;
+        this.hours = hour;
+        this.minutes = minute;
+        this.seconds = second;
     }
 
     public int getHour() {
@@ -34,6 +34,7 @@ public class duration implements Comparable<duration> {
     public static void main(String[] args) throws FileNotFoundException {
         File file;
         Scanner scan;
+        ArrayList<duration> durationArray = new ArrayList<duration>();
 
         file = new File(System.getProperty("user.dir") + "/albums.txt");
         //gets the file from the directory otherwise would have to copy from path.
@@ -43,13 +44,20 @@ public class duration implements Comparable<duration> {
 
         do {
             String currentLine = scan.nextLine();
-            if (currentLine.substring(0,1) != "0"){
+            if (!(currentLine.substring(0,1).equals("0"))){
                 assert true;
                 //pass
             } else {
-                duration
+                int hour = Integer.parseInt(currentLine.substring(0,1));
+                int minute = Integer.parseInt(currentLine.substring(2,4));
+                int second = Integer.parseInt(currentLine.substring(5,7));
+
+                //read and casts substrings from the textfile into integers
+
+                durationArray.add(new duration(hour,minute,second));
             }
         } while (scan.hasNextLine());
 
+        System.out.println(durationArray.get(0).minutes);
     }
 }
