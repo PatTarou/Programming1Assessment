@@ -52,7 +52,5 @@ public class Track {
             }
         } while (scan.hasNextLine());
         scan.close();
-        System.out.println(trackArray);
-        
     }
 }
