@@ -1,14 +1,12 @@
-
 import java.io.*;
 import java.util.*;
 
-public class duration implements Comparable<duration> {
-
+public class Duration implements Comparable<Duration> {
     int hours;
     int minutes;
     int seconds;
 
-    public duration(int hour, int minute, int second) {
+    public Duration(int hour, int minute, int second) {
         this.hours = hour;
         this.minutes = minute;
         this.seconds = second;
@@ -27,14 +25,14 @@ public class duration implements Comparable<duration> {
     }
 
     @Override
-    public int compareTo(duration o) {
+    public int compareTo(Duration o) {
         return 1;
     }
 
     public static void main(String[] args) throws FileNotFoundException {
         File file;
         Scanner scan;
-        ArrayList<duration> durationArray = new ArrayList<duration>();
+        ArrayList<Duration> durationArray = new ArrayList<Duration>();
 
         file = new File(System.getProperty("user.dir") + "/albums.txt");
         //gets the file from the directory otherwise would have to copy from path.
@@ -54,10 +52,8 @@ public class duration implements Comparable<duration> {
 
                 //read and casts substrings from the textfile into integers
 
-                durationArray.add(new duration(hour,minute,second));
-            }
+                durationArray.add(new Duration
         } while (scan.hasNextLine());
-
-        System.out.println(durationArray.get(0).minutes);
+        scan.close();
     }
-}
+} 
