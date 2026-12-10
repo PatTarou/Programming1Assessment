@@ -1,3 +1,4 @@
 {
-    "jdk.runConfig.cwd": "/Users/pconlon/Downloads/Programming1Assessment"
+    "jdk.runConfig.cwd": "/Users/pconlon/Downloads/Programming1Assessment",
+    "java.debug.settings.onBuildFailureProceed": true
 }
