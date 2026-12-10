@@ -1,12 +1,12 @@
 import java.util.*;
 
-public class album {
+public class Album {
     String artist;
     String albumTitle;
     int releaseYear;
-    ArrayList<track> trackList;
+    ArrayList<Track> trackList;
 
-    public album(String artistName, String title, int year, ArrayList<track> tracks){
+    public Album(String artistName, String title, int year, ArrayList<Track> tracks){
 
     }
 }

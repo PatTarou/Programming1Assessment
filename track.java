@@ -1,12 +1,12 @@
 import java.io.*;
 import java.util.*;
 
-public class track {
+public class Track {
     String name;
     String artist;
     Duration duration;
 
-    public track(String trackName, Duration trackLength){
+    public Track(String trackName, Duration trackLength){
         this.name = trackName;
         this.duration = trackLength;
 
