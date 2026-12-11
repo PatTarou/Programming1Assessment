@@ -30,9 +30,14 @@ public class Album {
         return trackList;
     }
 
+        
+    public String toString(){
+        return "hi";
+    }
+
     public static ArrayList<Album> albumArray;
 
-    public static void main(String[] args) throws FileNotFoundException{
+    public static void main() throws FileNotFoundException{
         File file;
         Scanner scan;
         albumArray = new ArrayList<Album>();

@@ -19,6 +19,11 @@ public class Track {
         return duration;
     }
 
+    
+    public String toString(){
+        return "hi";
+    }
+
     public static ArrayList<Track> trackArray;
 
     public static void main() throws FileNotFoundException {

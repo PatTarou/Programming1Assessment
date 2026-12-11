@@ -25,10 +25,16 @@ public class Duration implements Comparable<Duration> {
     public int getSeconds() {
         return seconds;
     }
-
+    
     @Override
-    public int compareTo(Duration o) {
-        return 1;
+    public int compareTo(Duration b) {
+        //if (this.hours < b.hours) 
+        return 0;
+    }
+
+        
+    public String toString(){
+        return "hi";
     }
 
     public static ArrayList<Duration> durationArray;
