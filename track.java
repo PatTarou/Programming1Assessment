@@ -21,7 +21,7 @@ public class Track {
 
     public static ArrayList<Track> trackArray;
 
-    public static void main(String[] args) throws FileNotFoundException {
+    public static void main() throws FileNotFoundException {
         File file;
         Scanner scan;
         trackArray = new ArrayList<Track>();

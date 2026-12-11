@@ -1,3 +1,4 @@
+import java.io.*;
 import java.util.*;
 
 public class Album {
@@ -34,28 +35,34 @@ public class Album {
     public static void main(String[] args) throws FileNotFoundException{
         File file;
         Scanner scan;
-        albumArray = new ArrayList<Album>()
+        albumArray = new ArrayList<Album>();
 
         file = new File(System.getProperty("user.dir") + "/albums.txt");
         //gets the file from the directory otherwise would have to copy from path.
 
         scan = new Scanner(file);
 
-        int albumCounter = 0
-        int trackArrayCounter = 0
+        int albumCounter = 0;
+        int trackArrayCounter = 0;
+
+        Track.main();
 
         do{
-            String currentLine = scan.nextLine()
+            String currentLine = scan.nextLine();
             if (!currentLine.substring(0,1).equals("0")){
-                String artist = currentLine.substring(0, currentLine.indexOf(':'))
-                String title = currentLine.substring(currentLine.indexOf(':')+2,currentLine.indexOf('(')-1)
-                int yearRelease = Integer.parseInt(currentLine.substring(currentLine.indexOf('(')+1,currentLine.indexOf(')')))
-                ArrayList<Track> trackList = new ArrayList<Track>()
+                String artist = currentLine.substring(0, currentLine.indexOf(':'));
+                String title = currentLine.substring(currentLine.indexOf(':')+2,currentLine.indexOf('(')-1);
+                int yearRelease = Integer.parseInt(currentLine.substring(currentLine.indexOf('(')+1,currentLine.indexOf(')')));
+                ArrayList<Track> trackList = new ArrayList<Track>();
 
-                albumArray.add()
+                albumArray.add(new Album(artist, title, yearRelease, trackList));
                 albumCounter++;
+            } else {
+                albumArray.get(albumCounter-1).trackList.add(Track.trackArray.get(trackArrayCounter));
+                trackArrayCounter++;
             }
 
-        }while (scan.hasNextLine())
+        }while (scan.hasNextLine());
+        scan.close();
     }
 }
