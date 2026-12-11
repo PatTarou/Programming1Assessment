@@ -42,7 +42,7 @@ public class Album {
         Scanner scan;
         albumArray = new ArrayList<Album>();
 
-        file = new File(System.getProperty("user.dir") + "/albums.txt");
+        file = new File("albums.txt");
         //gets the file from the directory otherwise would have to copy from path.
 
         scan = new Scanner(file);

@@ -34,7 +34,7 @@ public class Track {
         Duration.main();
         //initialise the main method from duration to be able to get contents of the durationArray
 
-        file = new File(System.getProperty("user.dir") + "/albums.txt");
+        file = new File("albums.txt");
         //gets the file from the directory otherwise would have to copy from path.
 
         scan = new Scanner(file);
